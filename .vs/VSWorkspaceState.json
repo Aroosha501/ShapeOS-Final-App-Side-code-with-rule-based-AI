@@ -1,9 +1,9 @@
 {
   "ExpandedNodes": [
     "",
+    "\\ai_engine",
     "\\flutter_application_1",
     "\\flutter_application_1\\lib",
-    "\\flutter_application_1\\lib\\models",
     "\\flutter_application_1\\lib\\screens",
     "\\flutter_application_1\\lib\\services",
     "\\flutter_application_1\\lib\\widgets",
@@ -11,6 +11,5 @@
     "\\flutter_application_1\\macos\\Flutter",
     "\\flutter_application_1\\macos\\Runner"
   ],
-  "SelectedNode": "\\flutter_application_1\\lib\\screens\\budget_analysis_screen.dart",
   "PreviewInSolutionExplorer": false
 }

@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\SHAPEOS\\ShapeOS-Final-App-Side-code-with-rule-based-AI\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SHAPEOS\\ShapeOS-Final-App-Side-code-with-rule-based-AI\\flutter_application_1\\lib\\screens\\budget_analysis_screen.dart||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:flutter_application_1\\lib\\screens\\budget_analysis_screen.dart||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SHAPEOS\\ShapeOS-Final-App-Side-code-with-rule-based-AI\\flutter_application_1\\lib\\screens\\device_detail_screen.dart||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:flutter_application_1\\lib\\screens\\device_detail_screen.dart||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
@@ -30,11 +34,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
+              "Title": "budget_analysis_screen.dart",
+              "DocumentMoniker": "D:\\SHAPEOS\\ShapeOS-Final-App-Side-code-with-rule-based-AI\\flutter_application_1\\lib\\screens\\budget_analysis_screen.dart",
+              "RelativeDocumentMoniker": "flutter_application_1\\lib\\screens\\budget_analysis_screen.dart",
+              "ToolTip": "D:\\SHAPEOS\\ShapeOS-Final-App-Side-code-with-rule-based-AI\\flutter_application_1\\lib\\screens\\budget_analysis_screen.dart",
+              "RelativeToolTip": "flutter_application_1\\lib\\screens\\budget_analysis_screen.dart",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAAAPYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-26T09:07:45.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "pubspec.yaml",
               "DocumentMoniker": "D:\\SHAPEOS\\ShapeOS-Final-App-Side-code-with-rule-based-AI\\flutter_application_1\\pubspec.yaml",
               "RelativeDocumentMoniker": "flutter_application_1\\pubspec.yaml",
@@ -46,7 +63,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "device_detail_screen.dart",
               "DocumentMoniker": "D:\\SHAPEOS\\ShapeOS-Final-App-Side-code-with-rule-based-AI\\flutter_application_1\\lib\\screens\\device_detail_screen.dart",
               "RelativeDocumentMoniker": "flutter_application_1\\lib\\screens\\device_detail_screen.dart",
@@ -59,7 +76,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "device_model.dart",
               "DocumentMoniker": "D:\\SHAPEOS\\ShapeOS-Final-App-Side-code-with-rule-based-AI\\flutter_application_1\\lib\\models\\device_model.dart",
               "RelativeDocumentMoniker": "flutter_application_1\\lib\\models\\device_model.dart",
@@ -67,12 +84,11 @@
               "RelativeToolTip": "flutter_application_1\\lib\\models\\device_model.dart",
               "ViewState": "AgIAAFMAAAAAAAAAAADwv1MAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-12-25T13:38:49.742Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-25T13:38:49.742Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "dashboard_screen.dart",
               "DocumentMoniker": "D:\\SHAPEOS\\ShapeOS-Final-App-Side-code-with-rule-based-AI\\flutter_application_1\\lib\\screens\\dashboard_screen.dart",
               "RelativeDocumentMoniker": "flutter_application_1\\lib\\screens\\dashboard_screen.dart",
@@ -80,12 +96,11 @@
               "RelativeToolTip": "flutter_application_1\\lib\\screens\\dashboard_screen.dart",
               "ViewState": "AgIAAPgAAAAAAAAAAADwvxUBAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-12-25T10:47:47.487Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-25T10:47:47.487Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "main.dart",
               "DocumentMoniker": "D:\\SHAPEOS\\ShapeOS-Final-App-Side-code-with-rule-based-AI\\flutter_application_1\\lib\\main.dart",
               "RelativeDocumentMoniker": "flutter_application_1\\lib\\main.dart",
