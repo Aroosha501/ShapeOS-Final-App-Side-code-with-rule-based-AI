@@ -1,0 +1,5 @@
+# Firebase / Google secrets
+**/serviceAccountKey.json
+**/*.key
+**/*.pem
+.env
