@@ -24,7 +24,7 @@ def fetch_latest_iot_data():
         ref = db.reference('/iot_data')
         data = ref.get()
         if data is None:
-            data = {}  # return empty dict if no data
+            data = {}  
         return data
     except Exception as e:
         print("Error fetching IoT data:", e)

@@ -85,7 +85,7 @@ class _DeviceDetailScreenState extends State<DeviceDetailScreen> {
     );
   }
 
-  // ───────────────── CHART ─────────────────
+
 
   Widget _buildChart(String title, Color color, List<FlSpot> spots) {
     if (spots.isEmpty) {
@@ -96,7 +96,7 @@ class _DeviceDetailScreenState extends State<DeviceDetailScreen> {
     final minY = values.reduce((a, b) => a < b ? a : b);
     final maxY = values.reduce((a, b) => a > b ? a : b);
 
-    // 🔥 CLEAN & STABLE AXIS
+   
     final padding = (maxY - minY) * 0.2 + 0.01;
     final axisMin = (minY - padding);
     final axisMax = (maxY + padding);

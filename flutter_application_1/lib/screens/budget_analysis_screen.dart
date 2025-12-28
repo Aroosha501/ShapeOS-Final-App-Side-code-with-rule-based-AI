@@ -20,7 +20,7 @@ class _BudgetAnalysisScreenState extends State<BudgetAnalysisScreen> {
 
   StreamSubscription<DatabaseEvent>? _subscription;
 
-  /// live calculated values
+ 
   Map<String, double> dailyUnits = {};
   Map<String, String> recommendations = {};
 

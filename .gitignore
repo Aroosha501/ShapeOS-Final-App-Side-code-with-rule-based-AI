@@ -3,3 +3,18 @@
 **/*.key
 **/*.pem
 .env
+
+# Visual Studio
+.vs/
+
+# Flutter / Dart
+.dart_tool/
+build/
+ios/Pods/
+android/.gradle/
+android/app/build/
+android/local.properties
+
+# OS files
+.DS_Store
+Thumbs.db

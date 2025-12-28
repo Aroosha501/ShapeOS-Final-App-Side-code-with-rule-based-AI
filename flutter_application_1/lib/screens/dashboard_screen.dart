@@ -12,7 +12,7 @@ import '../widgets/energy_tab.dart';
 import '../widgets/security_tab.dart';
 import '../widgets/logs_tab.dart';
 import '../widgets/voice_tab.dart';
-import '../widgets/ai_monitor_tab.dart'; // ✅ RESTORED
+import '../widgets/ai_monitor_tab.dart';
 import '../screens/budget_analysis_screen.dart';
 import '../screens/device_detail_screen.dart';
 

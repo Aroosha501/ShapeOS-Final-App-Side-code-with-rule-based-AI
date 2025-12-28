@@ -11,7 +11,7 @@ class DeviceModel {
   final double voltageLeakage;
   final double energy;
 
-  // 🔹 History for graphs / AI
+ 
   final List<double> voltageHistory;
   final List<double> currentHistory;
   final List<double> powerHistory;
@@ -32,9 +32,7 @@ class DeviceModel {
     this.powerHistory = const [],
   });
 
-  // =========================================================
-  // 🔹 COPY WITH (BACKWARD + FORWARD COMPATIBLE)
-  // =========================================================
+  
   DeviceModel copyWith({
     bool? isOn,
     double? power,
@@ -64,9 +62,7 @@ class DeviceModel {
     );
   }
 
-  // =========================================================
-  // 🔹 FIREBASE SERIALIZATION
-  // =========================================================
+
   Map<String, dynamic> toMap() => {
         "name": name,
         "type": type,
@@ -82,9 +78,7 @@ class DeviceModel {
         "powerHistory": powerHistory,
       };
 
-  // =========================================================
-  // 🔹 FIREBASE DESERIALIZATION (SAFE FOR OLD DATA)
-  // =========================================================
+
   factory DeviceModel.fromMap(Map<dynamic, dynamic> map, String id) {
     if (!map.containsKey('name') || !map.containsKey('type')) {
       throw Exception("Not a device node");
@@ -107,9 +101,7 @@ class DeviceModel {
     );
   }
 
-  // =========================================================
-  // 🔹 SAFE PARSERS
-  // =========================================================
+
   static double _toDouble(dynamic value) {
     if (value == null) return 0;
     if (value is num) return value.toDouble();
